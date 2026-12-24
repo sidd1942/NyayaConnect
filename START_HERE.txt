@@ -1,0 +1,20 @@
+NYAYACONNECT - COMPLETE EDITABLE PROJECT (V3)
+===========================================
+TECHNOLOGY STACK: React.js (frontend), Node.js + Express.js (backend), MySQL Server (database).
+
+1. Extract the ZIP completely. Open the NyayaConnect_V3 folder in VS Code.
+2. Install Node.js 22+ and MySQL Community Server 8.x.
+3. Start MySQL Server. Open MySQL Workbench, create/test a connection to that server, then configure server/.env with the same host, port, username and password.
+4. Double-click SETUP.bat (or run npm run setup) to install packages and create/seed the database.
+5. Double-click START.bat to start the development frontend and backend.
+6. Open http://localhost:5173/ in Chrome.
+7. For the built single-server version, run INSTALL_AND_BUILD.bat followed by RUN_WEBSITE.bat; open http://localhost:5000/.
+8. For admin: npm --prefix server run admin -- YOUR_REGISTERED_EMAIL
+9. For a read-only live test: npm run smoke
+
+DO NOT open client/index.html directly or use Live Server: it is the React entry point.
+Frontend source is under client/src; Node.js/Express backend is under server/routes.
+The MySQL schema and starter guides are under database/. Use MySQL Workbench to run SQL queries against the same MySQL Server configured in server/.env. See docs/MYSQL-WORKBENCH.md.
+MySQL Workbench is optional for viewing/managing the database.
+See README.md, docs/DEPLOYMENT.md and docs/TESTING.md.
+Internet is required for the first npm package installation.

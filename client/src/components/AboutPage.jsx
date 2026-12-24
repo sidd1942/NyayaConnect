@@ -1,0 +1,5 @@
+import React, { useState, useEffect, useContext, createContext } from 'react';
+import { BrowserRouter, Routes, Route, Link, NavLink, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Title } from './SectionTitle.jsx';
+import { useApp } from '../context/AppContext.jsx';
+export function About() { const { t } = useApp(); return <section className="wrap narrow"><Title kicker="OUR PURPOSE" title={t('About NyayaConnect', 'ನ್ಯಾಯ ಕನೆಕ್ಟ್ ಬಗ್ಗೆ')}/><div className="card details"><p>{t('NyayaConnect is a student-built bilingual awareness portal connecting citizens to legal information and welfare programmes. It does not provide legal advice, determine eligibility, or submit applications.', 'ನ್ಯಾಯ ಕನೆಕ್ಟ್ ನಾಗರಿಕರಿಗೆ ಕಾನೂನು ಮತ್ತು ಕಲ್ಯಾಣ ಯೋಜನೆಗಳ ಮಾಹಿತಿ ನೀಡುವ ವಿದ್ಯಾರ್ಥಿ ನಿರ್ಮಿತ ದ್ವಿಭಾಷಾ ಪೋರ್ಟಲ್. ಇದು ಕಾನೂನು ಸಲಹೆ ಅಥವಾ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಸೇವೆಯಲ್ಲ.')}</p><p>{t('Always confirm current rules with the official department before acting.', 'ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಮೊದಲು ಅಧಿಕೃತ ಇಲಾಖೆಯ ನಿಯಮ ಪರಿಶೀಲಿಸಿ.')}</p><a className="btn" href="https://nalsa.gov.in/" target="_blank" rel="noreferrer">NALSA ↗</a></div></section>; }
