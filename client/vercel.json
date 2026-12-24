@@ -4,18 +4,9 @@
     {
       "source": "/api/:path*",
       "destination": "https://nyayaconnect-4.onrender.com/api/:path*"
-    }
-  ]
-}
-
-{
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://nyayaconnect-4.onrender.com/api/:path*"
     },
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "destination": "/index.html"
     }
   ]
